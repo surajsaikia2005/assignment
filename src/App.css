@@ -1,0 +1,252 @@
+nav {
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  border-bottom: 1px solid var(--border);
+  background: var(--bg);
+}
+
+nav a {
+  border-radius: 40%;
+  padding: 0 10px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+nav a:hover {
+  background-color: rgb(0, 50, 97);
+  text-decoration: none;
+  background-color: aqua;
+  color:aliceblue ;
+}
+
+.image{
+  border-radius: 20%;
+  width: 200px; 
+  border: 3px solid ;
+  border-color: rgb(48, 66, 100);
+  /* margin-top: 0; */
+  margin: 0 auto;
+}
+
+.edu{
+  display: flex;
+  margin: 150px auto;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.study{
+  border: 2px solid;
+  padding: 5px 10px;
+}
+
+.study p{
+  padding: 0;
+  margin: 10px 0 0 0;
+}
+
+/* counter */
+.counter{
+  border-radius: 10px;
+  font-size: 15px;
+  display: flex;
+  justify-content: right;
+  margin-right: 10px;
+  gap: 5px;
+}
+
+.counter p{
+  color: #ccc;
+  background-color:blueviolet ;
+  margin: 0;
+  padding: 2px;
+  border-radius: 10%;
+  font-family: 'Times New Roman', Times, serif;
+}
+
+.counter button{
+  margin: 0;
+  padding: 0 10px;
+}
+
+/* Skills */
+.skillcard{
+  margin: 50px 200px;
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.skillcard div{
+  padding: 10px 20px;
+  border-radius: 30px;
+  border: 1px solid;
+}
+
+.contactcard{
+  margin: 100px auto;
+}
+.contactcard form{
+  margin: auto;
+  display:flex;
+  flex-direction:column;
+  max-width:500px;
+}
+
+.contactcard input,
+.contactcard textarea{
+  margin:8px 0;
+  padding:10px;
+  border-radius:6px;
+  border:1px solid #ccc;
+  font-size:14px;
+}
+.contactcard button{
+  margin-top:10px;
+  padding:10px;
+  background-color:rgb(0, 50, 97);
+  color:white;
+  border:none;
+  border-radius:6px;
+  cursor:pointer;
+}
+
+.contactcard button:active{
+  background-color:rgba(0, 50, 97, 0.715);
+  transform: scale(0.9);
+  border: none;
+}
+
+
+/* API data */
+.dataapi{ 
+  margin: 50px 100px;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.idapi{
+  width: 260px;
+  padding: 15px; 
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background-color: var(--accent-bg);
+  text-align: left;
+}
+
+/* footer */
+.footer{
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  border-top: 1px solid var(--border);
+}
+
+#foot{
+  font-size: 15px;
+}
+
+#icon{
+  align-content: baseline;
+  font-size: 30px;
+  padding: 10px;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  align-items: center;
+  margin: auto;
+}
+
+#icon a{
+  margin: 0 5px;
+  font-size: inherit;
+}
+
+.fa-instagram{
+  color:#f542e6;
+}
+.fa-facebook{
+  color:#1877F2;
+}
+.fa-github{
+  color:#1877F2;
+}
+.fa-envelope{
+  color:#004b87;
+}
+
+/* Weather */
+#in{
+  padding: 10px 15px; 
+  border-radius: 6px; 
+  border: 1px solid var(--border);
+  background:var(--bg);
+  color: var(--text-h);
+  width: 250px;
+}
+
+#but{
+  margin-left: 10px;
+  padding: 10px 20px;
+  background-color: var(--accent);
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  opacity: 0.7;
+}
+
+#wp{
+  color: #ff4d4d;
+  background-color: rgba(255,77,77,0.1);
+  padding: 10px;
+  border-radius: 6px;
+  display: inline-block;
+}
+
+#a2{
+  margin-top: 10px;
+  padding: 25px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  display: inline-block;
+  background-color: var(--accent-bg);
+  box-shadow: var(--shadow);
+  min-width: 280px;
+}
+
+#a2 h3{
+  margin: 0 0 15px 0;
+  color: var(--text-h);
+  font-size: 24px;
+}
+
+#a3{
+  font-size: 18px;
+  line-height: 2;
+}
+#a3 #p2{
+  margin: 0;
+}
+
+#sp1{
+  font-size: 32px;
+  font-weight: bold;
+  color: var(--accent);
+}
+
+#p1{
+  margin: 0;
+  text-transform: capitalize;
+}
+
